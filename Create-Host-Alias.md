@@ -11,5 +11,6 @@
      Host custom_name
          HostName ip/host name
          User username
+         IdentityFile ~/.ssh/dashboardkey.pem
 
 ***
