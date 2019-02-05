@@ -1,4 +1,4 @@
-**Log HassleFree :D**
+**Login HassleFree :D**
 
 When we login to the remote machine, it will always asking password whenever you attempt to log in. So do the process below- to get rid of asking password every time-
 
